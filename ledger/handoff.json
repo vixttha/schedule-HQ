@@ -1,67 +1,55 @@
 {
-  "schema_version": 1,
   "active": {
-    "version": "v0.0.0.4",
-    "phase": "Internal Auditor",
-    "next_action": "Same-session exact source/PR qualification: 14/14 public jobs, 112 current methods per OS, 34 schema cases, historical .1/.2/.3 rollback and isolated exact-repository adoption passed. Read-only scheduled host first observation completed; associated conversation routing references match, actual delivery acknowledgment unknown; second scheduled occurrence required to assess suppression. Pause/resume configuration verified. No independent adopter, separate remote target, hard permission boundary, live interrupted recovery or full host privacy qualification. No merge or closure. Obtain genuine remaining evidence.",
-    "fix_sha": "82682c75e801956a0041f0f3db474484ada4473d",
-    "candidate_sha": "82682c75e801956a0041f0f3db474484ada4473d",
-    "pull_request": 7,
-    "evidence": [
-      "https://github.com/vixttha/schedule-HQ/actions/runs/45828184414/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/45828184682/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/45828359454/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/45828359268/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/45828287875/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/45828480145/attempts/1"
-    ],
-    "issue": 6
+    "candidate_sha": null,
+    "evidence": [],
+    "fix_sha": null,
+    "issue": 6,
+    "next_action": "Owner approved SHQ-INC-010 P01–P03 bounded rework in existing Issue #6/PR #7, six-path envelope in Issue #10. Preserve historical read-only qualification; no live activation, merge, release or expanded scope.",
+    "phase": "Worker",
+    "pull_request": null,
+    "version": "v0.0.0.4"
   },
   "history": [
     {
-      "handoff": {
-        "issue": 2,
-        "version": "v0.0.0.2",
-        "phase": "Head",
-        "next_action": "Bounded Worker batch completed at b5855ba70b3939e3399c31a9049668d2c0f60c00; draft PR #3 targets Schedule-HQ-Template, base e0f9e7acab71efa71fd4898625360966a5fa08a3, proposed merge ccb4fd8d0f2c1bd18aa900bb79e20dcbfaff3e5c, actual merge absent. Source-head public runner https://github.com/vixttha/schedule-HQ/actions/runs/45789892704/attempts/1: 27/27 tests on each Ubuntu and Windows; frozen blob and generated-view checks passed. Installed VIB manifest requires main as PR base; its get_pr check rejects isolated template base. Return to Head for reconciliation without claiming formal Validate or independent Auditor acceptance. Next: design owner-authorized isolated-template target compatibility (do not edit package pins or retarget PR to main), then continue remaining .2 regression and graph gates. No active remote session lease claimed.",
-        "fix_sha": null,
-        "candidate_sha": null,
-        "pull_request": null,
-        "evidence": []
-      },
-      "disposition": "rework",
       "decision": "Owner-approved options 1–14; reconcile with populated main",
+      "disposition": "rework",
+      "handoff": {
+        "candidate_sha": null,
+        "evidence": [],
+        "fix_sha": null,
+        "issue": 2,
+        "next_action": "Bounded Worker batch completed at b5855ba70b3939e3399c31a9049668d2c0f60c00; draft PR #3 targets Schedule-HQ-Template, base e0f9e7acab71efa71fd4898625360966a5fa08a3, proposed merge ccb4fd8d0f2c1bd18aa900bb79e20dcbfaff3e5c, actual merge absent. Source-head public runner https://github.com/vixttha/schedule-HQ/actions/runs/45789892704/attempts/1: 27/27 tests on each Ubuntu and Windows; frozen blob and generated-view checks passed. Installed VIB manifest requires main as PR base; its get_pr check rejects isolated template base. Return to Head for reconciliation without claiming formal Validate or independent Auditor acceptance. Next: design owner-authorized isolated-template target compatibility (do not edit package pins or retarget PR to main), then continue remaining .2 regression and graph gates. No active remote session lease claimed.",
+        "phase": "Head",
+        "pull_request": null,
+        "version": "v0.0.0.2"
+      },
       "merged_sha": null
     },
     {
+      "decision": "Owner requests resolution of remaining qualification gaps before option 15. Return existing issue #2 to Worker for bounded offline schema, privacy and stable identity qualification; previous mechanical evidence retained, no independent acceptance asserted, no new runtime or live rename, no merge. Manual serial owner-authorized rework; no persistent host lease asserted.",
+      "disposition": "rework",
       "handoff": {
-        "issue": 2,
-        "version": "v0.0.0.2",
-        "phase": "Internal Auditor",
-        "next_action": "Mechanical source/PR checks and graph/catalog receipts verified. Independent final review pending; no host enforcement, real repository rename, full privacy ingress, artifact permanent bytes, or owner acceptance asserted. Head must decide remaining gates; do not merge.",
-        "fix_sha": "ab6235f64c45c3739bcd2b138da0824e5082e8ef",
         "candidate_sha": "ab6235f64c45c3739bcd2b138da0824e5082e8ef",
-        "pull_request": 3,
         "evidence": [
           "https://github.com/vixttha/schedule-HQ/actions/runs/45792557636/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45792567307/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45792728030/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45792806183/attempts/1"
-        ]
+        ],
+        "fix_sha": "ab6235f64c45c3739bcd2b138da0824e5082e8ef",
+        "issue": 2,
+        "next_action": "Mechanical source/PR checks and graph/catalog receipts verified. Independent final review pending; no host enforcement, real repository rename, full privacy ingress, artifact permanent bytes, or owner acceptance asserted. Head must decide remaining gates; do not merge.",
+        "phase": "Internal Auditor",
+        "pull_request": 3,
+        "version": "v0.0.0.2"
       },
-      "disposition": "rework",
-      "decision": "Owner requests resolution of remaining qualification gaps before option 15. Return existing issue #2 to Worker for bounded offline schema, privacy and stable identity qualification; previous mechanical evidence retained, no independent acceptance asserted, no new runtime or live rename, no merge. Manual serial owner-authorized rework; no persistent host lease asserted.",
       "merged_sha": null
     },
     {
+      "decision": "Owner-authorized offline architecture integration and closure; actual main public-runner 4/4 pass. Independent review, live host enforcement, live rename and external smoke remain follow-ups. No release or activation.",
+      "disposition": "integrated",
       "handoff": {
-        "issue": 2,
-        "version": "v0.0.0.2",
-        "phase": "Head",
-        "next_action": "Owner explicitly authorizes .2 merge and issue closure for offline architecture scope; same-session review recorded. Independent review and live host qualification remain outstanding, not certified; carry to next checkpoint. Verify actual merged SHA before closure. No release or activation.",
-        "fix_sha": "62731879202e145c32ce4517f693f7568f5e20d1",
         "candidate_sha": "62731879202e145c32ce4517f693f7568f5e20d1",
-        "pull_request": 3,
         "evidence": [
           "https://github.com/vixttha/schedule-HQ/actions/runs/45794708618/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45794715404/attempts/1",
@@ -70,21 +58,21 @@
           "https://github.com/vixttha/schedule-HQ/actions/runs/45795520897/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45795736361/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45796926490/attempts/1"
-        ]
+        ],
+        "fix_sha": "62731879202e145c32ce4517f693f7568f5e20d1",
+        "issue": 2,
+        "next_action": "Owner explicitly authorizes .2 merge and issue closure for offline architecture scope; same-session review recorded. Independent review and live host qualification remain outstanding, not certified; carry to next checkpoint. Verify actual merged SHA before closure. No release or activation.",
+        "phase": "Head",
+        "pull_request": 3,
+        "version": "v0.0.0.2"
       },
-      "disposition": "integrated",
-      "decision": "Owner-authorized offline architecture integration and closure; actual main public-runner 4/4 pass. Independent review, live host enforcement, live rename and external smoke remain follow-ups. No release or activation.",
       "merged_sha": "1d2028fed6ed731432fd6d8670ddb9f3e4e5a5c8"
     },
     {
+      "decision": "Owner requested finish .3; repair two recorded audit findings within same issue; no lease, live activation or gate waiver asserted.",
+      "disposition": "rework",
       "handoff": {
-        "issue": 4,
-        "version": "v0.0.0.3",
-        "phase": "Internal Auditor",
-        "next_action": "Exact source and proposed merge 14/14 public jobs green; 12 source/PR ZIPs and exact 20-feature graph ZIP validated; catalog and permanent graph preservation verified. Same-session mechanical review only. Genuine host scheduler lease, delivery, durable shared persistence, real rename and independent review remain unqualified. Additional direct reconciliation cross-slot adversarial test and acknowledgment-history scope must be assessed. No merge/closure or live activation; await applicable acceptance or explicit owner disposition.",
-        "fix_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
         "candidate_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
-        "pull_request": 5,
         "evidence": [
           "https://github.com/vixttha/schedule-HQ/actions/runs/45800491371/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45800491339/attempts/1",
@@ -94,21 +82,21 @@
           "https://github.com/vixttha/schedule-HQ/actions/runs/45801524739/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45801869623/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45801736403/attempts/1"
-        ]
+        ],
+        "fix_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
+        "issue": 4,
+        "next_action": "Exact source and proposed merge 14/14 public jobs green; 12 source/PR ZIPs and exact 20-feature graph ZIP validated; catalog and permanent graph preservation verified. Same-session mechanical review only. Genuine host scheduler lease, delivery, durable shared persistence, real rename and independent review remain unqualified. Additional direct reconciliation cross-slot adversarial test and acknowledgment-history scope must be assessed. No merge/closure or live activation; await applicable acceptance or explicit owner disposition.",
+        "phase": "Internal Auditor",
+        "pull_request": 5,
+        "version": "v0.0.0.3"
       },
-      "disposition": "rework",
-      "decision": "Owner requested finish .3; repair two recorded audit findings within same issue; no lease, live activation or gate waiver asserted.",
       "merged_sha": null
     },
     {
+      "decision": "Owner-approved offline .3 scope; actual main 7/7 public runner jobs passed, six ZIPs inspected and verified; frozen exact merged SHA; issue #4 closed completed. Real scheduler host lease/fencing, delivery, shared durability, authorized rename and host privacy/browser qualification explicitly deferred. Independent review NOT RUN; README external/editorial checks not certified by smoke. No activation, release or next version.",
+      "disposition": "integrated",
       "handoff": {
-        "issue": 4,
-        "version": "v0.0.0.3",
-        "phase": "Head",
-        "next_action": "Owner explicitly accepts v0.0.0.3 as qualified OFFLINE execution-evidence checkpoint and authorizes merge, actual-main verification, freeze and issue #4 closure. Genuine host lease, delivery, shared durability, live rename and host-specific privacy/browser checks are deferred to a future checkpoint; independent review remains NOT RUN and is not a claim of this offline owner acceptance. No live activation, production database, GitHub Release or next version authorization. Verify actual main before closure.",
-        "fix_sha": "68ef756efb5c723d1c85eff3241ec91b5e59e271",
         "candidate_sha": "68ef756efb5c723d1c85eff3241ec91b5e59e271",
-        "pull_request": 5,
         "evidence": [
           "https://github.com/vixttha/schedule-HQ/actions/runs/45815052657/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45815059816/attempts/1",
@@ -120,11 +108,38 @@
           "https://github.com/vixttha/schedule-HQ/actions/runs/45815547881/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45816401623/attempts/1",
           "https://github.com/vixttha/schedule-HQ/actions/runs/45816401759/attempts/1"
-        ]
+        ],
+        "fix_sha": "68ef756efb5c723d1c85eff3241ec91b5e59e271",
+        "issue": 4,
+        "next_action": "Owner explicitly accepts v0.0.0.3 as qualified OFFLINE execution-evidence checkpoint and authorizes merge, actual-main verification, freeze and issue #4 closure. Genuine host lease, delivery, shared durability, live rename and host-specific privacy/browser checks are deferred to a future checkpoint; independent review remains NOT RUN and is not a claim of this offline owner acceptance. No live activation, production database, GitHub Release or next version authorization. Verify actual main before closure.",
+        "phase": "Head",
+        "pull_request": 5,
+        "version": "v0.0.0.3"
       },
-      "disposition": "integrated",
-      "decision": "Owner-approved offline .3 scope; actual main 7/7 public runner jobs passed, six ZIPs inspected and verified; frozen exact merged SHA; issue #4 closed completed. Real scheduler host lease/fencing, delivery, shared durability, authorized rename and host privacy/browser qualification explicitly deferred. Independent review NOT RUN; README external/editorial checks not certified by smoke. No activation, release or next version.",
       "merged_sha": "7b4575b42008f71c4c3a014bc6f23c0f1f89793d"
+    },
+    {
+      "decision": "Owner approved SHQ-INC-010 P01–P03 bounded rework in existing Issue #6/PR #7, six-path envelope in Issue #10. Preserve historical read-only qualification; no live activation, merge, release or expanded scope.",
+      "disposition": "rework",
+      "handoff": {
+        "candidate_sha": "82682c75e801956a0041f0f3db474484ada4473d",
+        "evidence": [
+          "https://github.com/vixttha/schedule-HQ/actions/runs/45828184414/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/45828184682/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/45828359454/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/45828359268/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/45828287875/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/45828480145/attempts/1"
+        ],
+        "fix_sha": "82682c75e801956a0041f0f3db474484ada4473d",
+        "issue": 6,
+        "next_action": "Same-session exact source/PR qualification: 14/14 public jobs, 112 current methods per OS, 34 schema cases, historical .1/.2/.3 rollback and isolated exact-repository adoption passed. Read-only scheduled host first observation completed; associated conversation routing references match, actual delivery acknowledgment unknown; second scheduled occurrence required to assess suppression. Pause/resume configuration verified. No independent adopter, separate remote target, hard permission boundary, live interrupted recovery or full host privacy qualification. No merge or closure. Obtain genuine remaining evidence.",
+        "phase": "Internal Auditor",
+        "pull_request": 7,
+        "version": "v0.0.0.4"
+      },
+      "merged_sha": null
     }
-  ]
+  ],
+  "schema_version": 1
 }

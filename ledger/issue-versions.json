@@ -1,44 +1,40 @@
 {
-  "schema_version": 1,
-  "repository": "vixttha/schedule-HQ",
   "issues": [
     {
-      "issue": 1,
-      "version": "v0.0.0.1",
-      "state": "assigned",
       "acceptance": [
         "Install independent, exact-source VIB, Veraphify and Provenistem branches; preserve main and license notices.",
         "Create portable five-task template with one authorized writer, four read-only monitors, same-conversation delivery, no delegation and exact-revision evidence.",
         "Qualify template, catalog and evidence graph on standard free GitHub-hosted runners; distinguish mechanical tests from genuine trial and owner acceptance.",
         "No automatic schedule activation, deployment, integration or release."
-      ]
+      ],
+      "issue": 1,
+      "state": "assigned",
+      "version": "v0.0.0.1"
     },
     {
-      "issue": 2,
-      "version": "v0.0.0.2",
-      "state": "integrated",
       "acceptance": [
         "Freeze exact v0.0.0.1 revisions, complete file inventory and outstanding evidence without rewriting prior assignment.",
         "Approve folder ownership, path map, stable entrypoints, schema evolution and rollback before moving runtime code.",
         "Define regression gates for contract, migration, provenance, concurrency, scheduler behavior and privacy; qualify planning on free public runners.",
         "No main merge, live activation or release; independent and owner acceptance remain separate."
-      ]
+      ],
+      "issue": 2,
+      "state": "integrated",
+      "version": "v0.0.0.2"
     },
     {
-      "issue": 4,
-      "version": "v0.0.0.3",
-      "state": "integrated",
       "acceptance": [
         "Preserve merged .2, prior version assignments and rollback; durable execution-history and delivery-cursor design with negative replay cases.",
         "Qualify authenticated identity, capability boundaries and write recovery without assuming live scheduler enforcement.",
         "Distinguish genuine host or independent review evidence from simulation; retain unavailable gates.",
         "Complete README smoke and external references; exact candidate public-runner, Graphify and catalog evidence.",
         "No live activation, new runtime, paid service, merge or release without further owner authorization."
-      ]
+      ],
+      "issue": 4,
+      "state": "integrated",
+      "version": "v0.0.0.3"
     },
     {
-      "version": "v0.0.0.4",
-      "state": "in_progress",
       "acceptance": [
         "Simple repository installation",
         "Generate five configured task prompts",
@@ -53,7 +49,11 @@
         "Privacy/security qualification",
         "Genuine independent adoption trial"
       ],
-      "issue": 6
+      "issue": 6,
+      "state": "in_progress",
+      "version": "v0.0.0.4"
     }
-  ]
+  ],
+  "repository": "vixttha/schedule-HQ",
+  "schema_version": 1
 }

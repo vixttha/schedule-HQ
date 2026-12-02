@@ -1,19 +1,5 @@
 {
-  "active": {
-    "candidate_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
-    "evidence": [
-      "https://github.com/vixttha/schedule-HQ/actions/runs/46885726469/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/46885726419/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/46885738649/attempts/1",
-      "https://github.com/vixttha/schedule-HQ/actions/runs/46885738735/attempts/1"
-    ],
-    "fix_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
-    "issue": 6,
-    "next_action": "Same-agent Internal Auditor accepts bounded offline P01–P03 candidate for owner review: 14/14 ordinary source/PR jobs, 130 tests per OS per scope, 34 schema cases per scope, all 161 historical rollback methods per OS per scope. Six paths only; 79 old blobs unchanged, 11 unrelated refs unchanged, historical VIB handoff and acceptance intact; five adopter schedules still disabled. No live adapter, exclusive writer/shared storage, actual delivery or independent qualification; CodeRabbit draft not reviewed. Stop before P04, fixture activation or integration. Issue #6 remains in progress; PR #7 remains draft.",
-    "phase": "Head",
-    "pull_request": 7,
-    "version": "v0.0.0.4"
-  },
+  "active": null,
   "history": [
     {
       "decision": "Owner-approved options 1–14; reconcile with populated main",
@@ -140,6 +126,26 @@
         "issue": 6,
         "next_action": "Same-session exact source/PR qualification: 14/14 public jobs, 112 current methods per OS, 34 schema cases, historical .1/.2/.3 rollback and isolated exact-repository adoption passed. Read-only scheduled host first observation completed; associated conversation routing references match, actual delivery acknowledgment unknown; second scheduled occurrence required to assess suppression. Pause/resume configuration verified. No independent adopter, separate remote target, hard permission boundary, live interrupted recovery or full host privacy qualification. No merge or closure. Obtain genuine remaining evidence.",
         "phase": "Internal Auditor",
+        "pull_request": 7,
+        "version": "v0.0.0.4"
+      },
+      "merged_sha": null
+    },
+    {
+      "decision": "Owner explicitly authorizes staging only under SHQ-R0-004-STAGE-001 Revision 1 for exact candidate 5b3c8de58c558f37cf4b5caffb0640b99c058f68. Accepted bounded legacy offline scope and all deferrals in https://github.com/vixttha/schedule-HQ/issues/6#issuecomment-7350795608 and https://github.com/vixttha/schedule-HQ/issues/6#issuecomment-7351849706. All 12 original acceptance criteria, four exact evidence attempts, prior history, unresolved P04/P06/P07/P08/P09/P11/P12 and residual P01–P03/P05/P10 obligations, incident INC-01–11 and P04–12, #8/#9 requirements and frozen 105 requirements preserved. Standard integration BLOCKED: native Standard requires successful exact-criterion PR evidence for every original criterion and has no per-criterion deferral mechanism. No unsupported success or policy mapping asserted. Staging releases cooperative active slot only; no integration, main merge, release, issue closure, new version claim, activation, advanced qualification or implementation authorized. Stop after exact staged readback.",
+      "disposition": "staged",
+      "handoff": {
+        "candidate_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
+        "evidence": [
+          "https://github.com/vixttha/schedule-HQ/actions/runs/46885726469/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/46885726419/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/46885738649/attempts/1",
+          "https://github.com/vixttha/schedule-HQ/actions/runs/46885738735/attempts/1"
+        ],
+        "fix_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
+        "issue": 6,
+        "next_action": "Same-agent Internal Auditor accepts bounded offline P01–P03 candidate for owner review: 14/14 ordinary source/PR jobs, 130 tests per OS per scope, 34 schema cases per scope, all 161 historical rollback methods per OS per scope. Six paths only; 79 old blobs unchanged, 11 unrelated refs unchanged, historical VIB handoff and acceptance intact; five adopter schedules still disabled. No live adapter, exclusive writer/shared storage, actual delivery or independent qualification; CodeRabbit draft not reviewed. Stop before P04, fixture activation or integration. Issue #6 remains in progress; PR #7 remains draft.",
+        "phase": "Head",
         "pull_request": 7,
         "version": "v0.0.0.4"
       },

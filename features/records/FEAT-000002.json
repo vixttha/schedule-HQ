@@ -18,7 +18,9 @@
     "Coordinate with interactive coding agents through explicit handoff; if ownership is ambiguous or stale, fail closed without writes or automatic takeover.",
     "No scheduled push or merge to main, official integration, release, tag, force-push or authority escalation; preserve historical checkpoints and owner control.",
     "Retain the legacy fixed-writer mode and existing negative lease regressions as historical compatibility obligations.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Support manual, deterministic rule-based and intelligent handoff proposals; transfer only after verified completion or safe recovery of the active transaction.",
+    "The same agent executes each five-step transaction; recovered invocations must establish continuity of identity, state and authority, never delegate phases."
   ],
   "testing": {
     "status": "untested"
@@ -58,6 +60,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000002.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000002.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000002.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000002.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

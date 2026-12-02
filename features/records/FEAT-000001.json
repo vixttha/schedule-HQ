@@ -17,7 +17,9 @@
     "Compose multiple reusable responsibility modules per task, with compatibility and permission checks; support hundreds of valid combinations without requiring hundreds of hardcoded prompts.",
     "Preserve the historical one-development/four-read-only preset and v1 behavior; do not imply its historical qualification establishes the modular design.",
     "Require the single-agent, one-lane, five-step contract for every engineering mutation and owner approval before activation.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Create, edit, version, save, share and reuse custom modules and presets, with import/export and compatibility checks.",
+    "Recommend project-specific module/task combinations from owner goals; preserve manual control and prohibit implicit activation or authority."
   ],
   "testing": {
     "status": "untested"
@@ -57,6 +59,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000001.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000001.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000001.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

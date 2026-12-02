@@ -19,7 +19,9 @@
     "Preserve cumulative Ghost lineage, failed attempts and qualified recovery pointers; no fabricated state from chat memory or transient runner files.",
     "Separate public-safe engineering evidence from private identifiers, prompts and acknowledgments; host persistence and real delivery require separate qualification.",
     "Use the smallest supported portable mechanism; no mandatory external service or change to historical schemas absent separate approval.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Preserve project-bound decisions, configuration, assignments, phase, scope, pending work, failures and checkpoints across invocations, retaining private cursor/replay/restore guarantees.",
+    "Use version-aware portable state, integrity checks, privacy projection and explicit interruption recovery; no mandatory service or invented persistence."
   ],
   "testing": {
     "status": "untested"
@@ -45,6 +47,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000011.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000011.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000011.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000011.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

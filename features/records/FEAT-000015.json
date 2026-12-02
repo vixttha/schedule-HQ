@@ -18,7 +18,9 @@
     "Bind repository identity, exact revisions, scope, active phase, ownership, pending work and evidence to portable project records.",
     "Require verified release/acquisition or recovery of the single lane before changing execution host; never delegate to a parallel agent.",
     "A returning interactive agent can inspect all Ghost candidates, failures, CI and audit findings, and resume from an owner-selected qualified point.",
-    "Keep private conversation data outside public records and retain original-conversation scheduled reporting; prove real host interoperability separately."
+    "Keep private conversation data outside public records and retain original-conversation scheduled reporting; prove real host interoperability separately.",
+    "Assess target harness capabilities and instructions before handoff; transfer/recover only verified project-bound state and authorized ownership, not arbitrary private context.",
+    "Returning agents can compare all Ghost candidates, audit, test, debug and reconcile conflicts, resuming from a selected qualified point; actual cross-host support requires qualification."
   ],
   "testing": {
     "status": "untested"
@@ -30,6 +32,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000002.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000002.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000015.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000015.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

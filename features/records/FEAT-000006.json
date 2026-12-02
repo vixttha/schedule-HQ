@@ -11,7 +11,9 @@
   ],
   "acceptance_criteria": [
     "Display actual run timestamps, positive and negative outcomes, proof and gaps without fabricating telemetry.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Provide customizable task/session views, actual timelines, Ghost lineage, evidence navigation and quality trends, with static historical views.",
+    "Show live telemetry only when supported and verified; label missing, stale and unverified data, protect private information."
   ],
   "testing": {
     "status": "untested"
@@ -44,6 +46,13 @@
       "source_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
       "source_path": "src/schedule_hq/evidence/history_report.py",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45800491371/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000006.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000006.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

@@ -11,7 +11,9 @@
   ],
   "acceptance_criteria": [
     "Keep stable task IDs and schema independent of temporary project branding.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Verify stable repository identity independently of display name, rename or transfer; reject unintended target substitution.",
+    "Support approved export/import, reusable templates and version-aware configuration migration with no-clobber and lossiness review, project isolation and no implicit transfer of secrets, private IDs or history."
   ],
   "testing": {
     "status": "untested"
@@ -44,6 +46,13 @@
       "source_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
       "source_path": "src/schedule_hq/adapters/observation.py",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45800491371/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000009.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000009.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

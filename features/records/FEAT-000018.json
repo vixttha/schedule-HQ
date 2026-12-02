@@ -19,7 +19,9 @@
     "Discover project-local instructions, installed optional tools, approved version plan, capabilities and target identity read-only.",
     "Present one concise owner approval proposal covering task composition, cadence, scope, conversation, authority, stop and rollback conditions.",
     "Create or activate nothing before explicit owner approval; verify actual host capacity, bindings, permissions and execution capability rather than inventing success.",
-    "Preserve reusable presets, host-independent configuration and clear blocked outcomes; no mandatory account-wide settings changes or extra infrastructure."
+    "Preserve reusable presets, host-independent configuration and clear blocked outcomes; no mandatory account-wide settings changes or extra infrastructure.",
+    "Offer manual setup, guided presets and goal-driven recommendations from project-local read-only discovery; present compatible combinations and limitations in one concise approval request.",
+    "Verify scope, actual host limits, capability and activation readback; preserve rollback guidance and manual overrides within authority without account-wide changes or extra infrastructure."
   ],
   "testing": {
     "status": "untested"
@@ -31,6 +33,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000001.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000018.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000018.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

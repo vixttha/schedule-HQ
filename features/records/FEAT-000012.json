@@ -17,7 +17,9 @@
     "Define stable responsibility modules independent of task slots, including development, debugging, testing, auditing, research, documentation and version management.",
     "Select or change eligible assignments using verified work state, dependencies, priorities, blockers and capability checks rather than the clock alone.",
     "Record assignment changes and reasons; never expand scope, grant new authority, create uncontrolled tasks or assume live host reconfiguration support.",
-    "Demonstrate multiple compatible combinations and safe transition between work phases without duplicate effects or concurrent engineering mutations."
+    "Demonstrate multiple compatible combinations and safe transition between work phases without duplicate effects or concurrent engineering mutations.",
+    "Provide combinable owner-controlled, rule-based and adaptive assignment modes using verified dependencies, priorities and blockers.",
+    "Record assignment reasons, preserve stable module/task identities and verify compatibility and host capability; assignment never grants lane ownership."
   ],
   "testing": {
     "status": "untested"
@@ -29,6 +31,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000001.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000012.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000012.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

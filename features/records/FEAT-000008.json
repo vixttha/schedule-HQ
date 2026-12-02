@@ -18,7 +18,9 @@
     "When VIB is absent, use standalone Schedule HQ state and version flow; an installed but incompatible or unverified VIB must not silently be bypassed or replaced.",
     "Discover optional tools read-only; respect installed versions, owner-approved interfaces and scope, never auto-install or upgrade them.",
     "Retain provider independence, ordinary public runner qualification and the existing historical evidence.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Discover compatible installed optional tools read-only, recommend integration options and obtain owner approval before installation or integration changes.",
+    "No silent bypass of installed incompatible/unverified VIB, competing authority or mandatory companion products; retain native compatible VIB and standalone operation when absent."
   ],
   "testing": {
     "status": "untested"
@@ -58,6 +60,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000008.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000008.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000008.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000008.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

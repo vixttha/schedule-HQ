@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000017",
   "title": "Automated Issue and Draft PR Management",
-  "summary": "Discover eligible issues, document confirmed defects, and prepare authorized issue records and draft PRs for isolated Ghost engineering without official acceptance or integration.",
+  "summary": "Complete authorized issue and draft PR lifecycle with duplicate detection, dependency tracking and evidence; never automatic merging, main pushes or official closure.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
@@ -39,6 +39,13 @@
       "repository": "vixttha/schedule-HQ",
       "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
       "path": "features/records/FEAT-000001.json"
+    },
+    {
+      "relation": "context",
+      "claim": "Owner-approved master design refinement; original idea, decisions and evidence preserved at predecessor. See docs/SHQ-MPD-001-r1.md",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "path": "ideas/records/IDEA-000017.json"
     }
   ],
   "decision": {

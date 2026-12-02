@@ -18,7 +18,9 @@
     "Continue eligible work beyond one issue or invocation, resume unfinished work, and perform bounded final discovery before declaring verified completion.",
     "On interruption, loss of capability, ambiguous ownership or terminal blocker, stop mutations safely and preserve recoverable evidence; do not silently stop every task or claim success.",
     "Confirm actual shutdown or report unavailable shutdown control, distinguish latest candidate from last qualified recovery point, and require separate owner approval for integration.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Support owner-configurable resource/retry bounds, pause/resume and emergency shutdown; verify settlement of in-flight writes and actual disabled/expired status or disclose inability.",
+    "No invocation limit, deadline or apparent empty queue silently equals engineering completion; honor approved mode and applicable final discovery/qualification."
   ],
   "testing": {
     "status": "untested"
@@ -58,6 +60,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000010.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000010.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000010.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000010.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

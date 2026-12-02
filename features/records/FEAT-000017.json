@@ -17,7 +17,9 @@
     "Review existing issues and PRs, avoid duplicate findings, link reproduction, root cause, scoped changes and exact evidence.",
     "Create or update only explicitly authorized issue/draft PR records and disposable candidate refs through the same single mutation lane.",
     "Preserve canonical issues open unless separately authorized; never merge, push to main, close official work, publish or assign competing canonical versions.",
-    "Verify actual API responses and exact draft head; report permission gaps and irreversible activity traces without blind retry."
+    "Verify actual API responses and exact draft head; report permission gaps and irreversible activity traces without blind retry.",
+    "Track eligible issue dependencies, duplicates, draft PR relationships and candidate progress; create/update only explicitly authorized records and isolated refs through the single lane.",
+    "Preserve open canonical issues and official gates; reconcile actual API results, uncertain writes and exact draft heads without automatic merge, official closure, main push or release."
   ],
   "testing": {
     "status": "untested"
@@ -29,6 +31,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000001.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000017.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000017.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

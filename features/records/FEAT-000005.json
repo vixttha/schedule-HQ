@@ -11,7 +11,9 @@
   ],
   "acceptance_criteria": [
     "Deduplicate unchanged results and distinguish scheduler status from product acceptance.",
-    "Fresh exact-revision verification and owner review required."
+    "Fresh exact-revision verification and owner review required.",
+    "Support configurable materiality thresholds and adaptive filtering on verified changed facts, not timestamps alone.",
+    "Do not hide newly material safety, authority or failure alerts through ordinary reporting preferences; distinguish suppression from actual delivery."
   ],
   "testing": {
     "status": "untested"
@@ -51,6 +53,13 @@
       "source_sha": "68ef756efb5c723d1c85eff3241ec91b5e59e271",
       "source_path": "src/schedule_hq/history/reconcile.py",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45815052657/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000005.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000005.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

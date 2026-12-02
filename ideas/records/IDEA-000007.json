@@ -2,13 +2,13 @@
   "schema_version": 1,
   "id": "IDEA-000007",
   "title": "Free public runner qualification",
-  "summary": "Use standard Ubuntu and Windows hosted runners with explicit test evidence.",
+  "summary": "Reusable project-specific and adaptive ordinary qualification profiles on free public Ubuntu/Windows runners, explicit evidence and separate advanced qualification approval.",
   "kind": "process",
   "origin": {
     "created_by": "joint",
     "source": "Owner-directed Schedule HQ foundation; public issue #1"
   },
-  "lifecycle_status": "captured",
+  "lifecycle_status": "adopted",
   "implementation_status": "planned",
   "testing": {
     "status": "untested"
@@ -33,6 +33,18 @@
       "repository": "vixttha/schedule-HQ",
       "commit": "e0f9e7acab71efa71fd4898625360966a5fa08a3",
       "path": ".github/workflows/verify-template.yml"
+    },
+    {
+      "relation": "context",
+      "claim": "Owner-approved master design refinement; original idea and evidence preserved at predecessor. See docs/SHQ-MPD-001-r1.md",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "path": "ideas/records/IDEA-000007.json"
     }
-  ]
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-02T15:16:24Z",
+    "reason": "Owner approved and froze SHQ-MPD-001 Revision 1, master selection D. Recorded at reconciliation time; direction only, not implementation authorization. See docs/SHQ-MPD-001-r1.md"
+  }
 }

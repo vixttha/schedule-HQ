@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000014",
   "title": "Ghost Version Management",
-  "summary": "Maintain cumulative unofficial development candidates across approved planned versions, preserving exact lineage, failed attempts, qualification evidence and recovery points for later owner review.",
+  "summary": "Complete Ghost Version lifecycle across approved planned versions, preserving exact lineage, failed attempts, qualification, comparison, selective recovery and owner-controlled acceptance.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
@@ -41,6 +41,13 @@
       "repository": "vixttha/schedule-HQ",
       "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
       "path": "features/records/FEAT-000001.json"
+    },
+    {
+      "relation": "context",
+      "claim": "Owner-approved master design refinement; original idea, decisions and evidence preserved at predecessor. See docs/SHQ-MPD-001-r1.md",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "path": "ideas/records/IDEA-000014.json"
     }
   ],
   "decision": {

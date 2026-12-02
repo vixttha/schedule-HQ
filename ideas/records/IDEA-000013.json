@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000013",
   "title": "Active and Unattended Development Modes",
-  "summary": "Support scheduled assistance during interactive coding and autonomous-within-scope continuation while the owner is away, plus research, maintenance and quality modes.",
+  "summary": "Complete configurable active and unattended development, research, maintenance and quality modes, with safe transitions and verified lane handoff.",
   "kind": "product",
   "origin": {
     "created_by": "joint",
@@ -39,6 +39,13 @@
       "repository": "vixttha/schedule-HQ",
       "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
       "path": "features/records/FEAT-000001.json"
+    },
+    {
+      "relation": "context",
+      "claim": "Owner-approved master design refinement; original idea, decisions and evidence preserved at predecessor. See docs/SHQ-MPD-001-r1.md",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "path": "ideas/records/IDEA-000013.json"
     }
   ],
   "decision": {

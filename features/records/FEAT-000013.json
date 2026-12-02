@@ -17,7 +17,9 @@
     "Support active development with read-only advisory work while another authorized coding agent owns the lane; require explicit safe handoff before scheduled mutations.",
     "Support unattended continuation from an approved baseline, queue and version plan, in the original associated conversation.",
     "Offer reusable configurations for research, maintenance and ongoing quality checks; mode does not grant authority.",
-    "Demonstrate transition between interactive and unattended work, owner pause/resume and no conflicting changes."
+    "Demonstrate transition between interactive and unattended work, owner pause/resume and no conflicting changes.",
+    "Support customizable and mixed presets for active coding, daytime absence, overnight work, research, maintenance and continuous quality.",
+    "Require verified lane handoff for scheduled mutations while permitting read-only assistance during another authorized agent's ownership."
   ],
   "testing": {
     "status": "untested"
@@ -29,6 +31,13 @@
       "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
       "source_path": "features/records/FEAT-000001.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    },
+    {
+      "kind": "other",
+      "claim": "Owner-approved SHQ-MPD-001 r1 design refinement; predecessor retained; not implementation or qualification evidence. See docs/SHQ-MPD-001-r1.md",
+      "source_sha": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "source_path": "features/records/FEAT-000013.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/28d65e2e2694086bbbc767bcf4cbb60064e4fed7/features/records/FEAT-000013.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

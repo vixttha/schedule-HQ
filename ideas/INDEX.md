@@ -4,17 +4,17 @@
 
 | ID | Idea | Lifecycle | Implementation |
 | --- | --- | --- | --- |
-| IDEA-000001 | Five coordinated scheduled tasks | captured | planned |
-| IDEA-000002 | Exclusive mutation lane | captured | planned |
-| IDEA-000003 | Same conversation delivery | captured | planned |
-| IDEA-000004 | Exact revision evidence | captured | planned |
-| IDEA-000005 | Material-change reporting | captured | planned |
-| IDEA-000006 | Timestamped operational dashboard | captured | planned |
-| IDEA-000007 | Free public runner qualification | captured | planned |
-| IDEA-000008 | Independent portable ecosystem tools | captured | planned |
-| IDEA-000009 | Rename-safe project identity | captured | planned |
-| IDEA-000010 | Release stop and escalation rules | captured | planned |
-| IDEA-000011 | Durable private execution history | exploring | in\_progress |
+| IDEA-000001 | Modular Scheduled Task Architecture | adopted | planned |
+| IDEA-000002 | Adaptive Single-Lane Engineering | adopted | planned |
+| IDEA-000003 | Same conversation delivery | adopted | planned |
+| IDEA-000004 | Exact revision evidence | adopted | planned |
+| IDEA-000005 | Material-change reporting | adopted | planned |
+| IDEA-000006 | Timestamped operational dashboard | adopted | planned |
+| IDEA-000007 | Free public runner qualification | adopted | planned |
+| IDEA-000008 | Independent and Composable Ecosystem Integration | adopted | planned |
+| IDEA-000009 | Rename-safe project identity | adopted | planned |
+| IDEA-000010 | Adaptive Session Lifecycle | adopted | planned |
+| IDEA-000011 | Persistent Engineering Continuity | adopted | in\_progress |
 | IDEA-000012 | Adaptive Responsibility Management | adopted | planned |
 | IDEA-000013 | Active and Unattended Development Modes | adopted | planned |
 | IDEA-000014 | Ghost Version Management | adopted | planned |

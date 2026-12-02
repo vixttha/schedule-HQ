@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "id": "IDEA-000011",
-  "title": "Durable private execution history",
-  "summary": "Persist private local observations, delivery cursors and fenced write intents with bounded replay and restore.",
+  "title": "Persistent Engineering Continuity",
+  "summary": "Complete portable private revision-bound state and interruption recovery, retaining decisions, pending work, phase, lineage, failure evidence and privacy safeguards.",
   "kind": "architecture",
   "origin": {
     "created_by": "joint",
     "source": "Owner-authorized issue #4 roadmap"
   },
-  "lifecycle_status": "exploring",
+  "lifecycle_status": "adopted",
   "implementation_status": "in_progress",
   "testing": {
     "status": "untested"
@@ -37,6 +37,18 @@
       "repository": "vixttha/schedule-HQ",
       "commit": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
       "path": "src/schedule_hq/history/store.py"
+    },
+    {
+      "relation": "context",
+      "claim": "Owner-approved master design refinement; original idea, decisions and evidence preserved at predecessor. See docs/SHQ-MPD-001-r1.md",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "28d65e2e2694086bbbc767bcf4cbb60064e4fed7",
+      "path": "ideas/records/IDEA-000011.json"
     }
-  ]
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-02T15:16:24Z",
+    "reason": "Owner approved and froze SHQ-MPD-001 Revision 1, master selection D. Recorded at reconciliation time; direction only, not implementation authorization. See docs/SHQ-MPD-001-r1.md"
+  }
 }

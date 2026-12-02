@@ -1,11 +1,16 @@
 {
   "active": {
     "candidate_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
-    "evidence": [],
+    "evidence": [
+      "https://github.com/vixttha/schedule-HQ/actions/runs/46885726469/attempts/1",
+      "https://github.com/vixttha/schedule-HQ/actions/runs/46885726419/attempts/1",
+      "https://github.com/vixttha/schedule-HQ/actions/runs/46885738649/attempts/1",
+      "https://github.com/vixttha/schedule-HQ/actions/runs/46885738735/attempts/1"
+    ],
     "fix_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
     "issue": 6,
-    "next_action": "Validate six-path P01–P03 incident correction on exact candidate and prospective merge; 18 added regression methods, preserve inherited 112 and schema/rollback checks; ordinary public Ubuntu/Windows only. Productive preflight remains blocked. No live trial, integration or approval.",
-    "phase": "Validate",
+    "next_action": "Exact source and proposed merge ordinary public CI 14/14 successful; actual checkout logs confirm 130 regression methods per OS per scope (112 inherited + 18 new), schema 34 per scope, rollback .1/.2/.3 5/58/98 per OS. Inspect six-path scope, historical preservation and limitations before returning to Head. No live authority or independent acceptance.",
+    "phase": "Internal Auditor",
     "pull_request": 7,
     "version": "v0.0.0.4"
   },

@@ -1,12 +1,12 @@
 {
   "active": {
-    "candidate_sha": null,
+    "candidate_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
     "evidence": [],
-    "fix_sha": null,
+    "fix_sha": "5b3c8de58c558f37cf4b5caffb0640b99c058f68",
     "issue": 6,
-    "next_action": "Owner approved SHQ-INC-010 P01–P03 bounded rework in existing Issue #6/PR #7, six-path envelope in Issue #10. Preserve historical read-only qualification; no live activation, merge, release or expanded scope.",
-    "phase": "Worker",
-    "pull_request": null,
+    "next_action": "Validate six-path P01–P03 incident correction on exact candidate and prospective merge; 18 added regression methods, preserve inherited 112 and schema/rollback checks; ordinary public Ubuntu/Windows only. Productive preflight remains blocked. No live trial, integration or approval.",
+    "phase": "Validate",
+    "pull_request": 7,
     "version": "v0.0.0.4"
   },
   "history": [

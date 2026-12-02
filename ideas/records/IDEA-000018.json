@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000018",
+  "title": "Intelligent Session Configuration and Onboarding",
+  "summary": "Provide a concise project-aware setup that composes tasks, approved work, cadence, operating mode, authority, recovery and reporting without repetitive manual architecture decisions.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Schedule HQ modular product direction and catalog reconciliation, 2026-12-02; see docs/SCHEDULE-HQ-MODULAR-DIRECTION-2026-12-02.md"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "critical",
+  "complexity": "unknown",
+  "categories": [
+    "schedule",
+    "engineering",
+    "modular"
+  ],
+  "benefits": [
+    "Provide a concise project-aware setup that composes tasks, approved work, cadence, operating mode, authority, recovery and reporting without repetitive manual architecture decisions."
+  ],
+  "risks": [
+    "Actual scheduler capacity, activation, conversation routing and credentials remain host-specific."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000003",
+    "IDEA-000006",
+    "IDEA-000008",
+    "IDEA-000009",
+    "IDEA-000010"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Historical project requirement context, not evidence of implementation or live qualification.",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "path": "features/records/FEAT-000001.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-02T14:07:07Z",
+    "reason": "Owner approved the modular product direction and catalog reconciliation. Timestamp is the reconciliation recording time; detailed implementation and qualification remain separately authorized."
+  }
+}

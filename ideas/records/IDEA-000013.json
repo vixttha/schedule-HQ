@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000013",
+  "title": "Active and Unattended Development Modes",
+  "summary": "Support scheduled assistance during interactive coding and autonomous-within-scope continuation while the owner is away, plus research, maintenance and quality modes.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Schedule HQ modular product direction and catalog reconciliation, 2026-12-02; see docs/SCHEDULE-HQ-MODULAR-DIRECTION-2026-12-02.md"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "critical",
+  "complexity": "unknown",
+  "categories": [
+    "schedule",
+    "engineering",
+    "modular"
+  ],
+  "benefits": [
+    "Support scheduled assistance during interactive coding and autonomous-within-scope continuation while the owner is away, plus research, maintenance and quality modes."
+  ],
+  "risks": [
+    "Interactive and scheduled ownership can conflict unless actual handoff and state are verified."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000003",
+    "IDEA-000010"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Historical project requirement context, not evidence of implementation or live qualification.",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "path": "features/records/FEAT-000001.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-02T14:07:07Z",
+    "reason": "Owner approved the modular product direction and catalog reconciliation. Timestamp is the reconciliation recording time; detailed implementation and qualification remain separately authorized."
+  }
+}

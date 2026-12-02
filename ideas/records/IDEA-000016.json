@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000016",
+  "title": "Engineering Quality Intelligence",
+  "summary": "Measure the quality and net benefit of scheduled engineering against comparable interactive development and use verified findings to improve future configurations.",
+  "kind": "research",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Schedule HQ modular product direction and catalog reconciliation, 2026-12-02; see docs/SCHEDULE-HQ-MODULAR-DIRECTION-2026-12-02.md"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "high",
+  "complexity": "unknown",
+  "categories": [
+    "schedule",
+    "engineering",
+    "modular"
+  ],
+  "benefits": [
+    "Measure the quality and net benefit of scheduled engineering against comparable interactive development and use verified findings to improve future configurations."
+  ],
+  "risks": [
+    "Comparable quality measurements need genuine evidence and sufficient observations."
+  ],
+  "related_ideas": [
+    "IDEA-000004",
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000007",
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Historical project requirement context, not evidence of implementation or live qualification.",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "path": "features/records/FEAT-000004.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-02T14:07:07Z",
+    "reason": "Owner approved the modular product direction and catalog reconciliation. Timestamp is the reconciliation recording time; detailed implementation and qualification remain separately authorized."
+  }
+}

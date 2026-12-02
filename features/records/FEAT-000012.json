@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000012",
+  "title": "Adaptive Responsibility Management",
+  "summary": "Reassign composable scheduled responsibilities as project conditions change, within the approved session scope, available host capabilities and one-lane contract.",
+  "kind": "workflow",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000012",
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Define stable responsibility modules independent of task slots, including development, debugging, testing, auditing, research, documentation and version management.",
+    "Select or change eligible assignments using verified work state, dependencies, priorities, blockers and capability checks rather than the clock alone.",
+    "Record assignment changes and reasons; never expand scope, grant new authority, create uncontrolled tasks or assume live host reconfiguration support.",
+    "Demonstrate multiple compatible combinations and safe transition between work phases without duplicate effects or concurrent engineering mutations."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Historical requirement context; new feature is planned and not implemented or qualified.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000001.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

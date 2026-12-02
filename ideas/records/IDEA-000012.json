@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000012",
+  "title": "Adaptive Responsibility Management",
+  "summary": "Reassign composable scheduled responsibilities as project conditions change, within the approved session scope, available host capabilities and one-lane contract.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Schedule HQ modular product direction and catalog reconciliation, 2026-12-02; see docs/SCHEDULE-HQ-MODULAR-DIRECTION-2026-12-02.md"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "critical",
+  "complexity": "unknown",
+  "categories": [
+    "schedule",
+    "engineering",
+    "modular"
+  ],
+  "benefits": [
+    "Reassign composable scheduled responsibilities as project conditions change, within the approved session scope, available host capabilities and one-lane contract."
+  ],
+  "risks": [
+    "Host task reconfiguration and actual ownership enforcement are unqualified."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Historical project requirement context, not evidence of implementation or live qualification.",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "path": "features/records/FEAT-000001.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-02T14:07:07Z",
+    "reason": "Owner approved the modular product direction and catalog reconciliation. Timestamp is the reconciliation recording time; detailed implementation and qualification remain separately authorized."
+  }
+}

@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
   "id": "FEAT-000008",
-  "title": "Independent portable ecosystem tools",
-  "summary": "Install VIB, Veraphify and Provenistem independently; database and external services optional.",
+  "title": "Independent and Composable Ecosystem Integration",
+  "summary": "Keep Schedule HQ independently usable with BNAI Layers 1–3 only; discover compatible VIB, Provenistem, Veraphify, Code Stack or other tools optionally without imposing dependencies or competing authority.",
   "kind": "integration",
   "lifecycle_status": "in_progress",
   "implementation_status": "in_progress",
   "idea_ids": [
-    "IDEA-000008"
+    "IDEA-000008",
+    "IDEA-000014",
+    "IDEA-000015",
+    "IDEA-000018"
   ],
   "acceptance_criteria": [
-    "Install VIB, Veraphify and Provenistem independently; database and external services optional.",
+    "Constrain adopter architecture to BNAI Layers 1–3; do not require a BNAI CLI, MCP server, dedicated GitHub App, database, paid hosting or additional coordinator.",
+    "When compatible VIB is installed, use its native issue/version/handoff flow without duplicate canonical numbering or writes to independent branches outside authority.",
+    "When VIB is absent, use standalone Schedule HQ state and version flow; an installed but incompatible or unverified VIB must not silently be bypassed or replaced.",
+    "Discover optional tools read-only; respect installed versions, owner-approved interfaces and scope, never auto-install or upgrade them.",
+    "Retain provider independence, ordinary public runner qualification and the existing historical evidence.",
     "Fresh exact-revision verification and owner review required."
   ],
   "testing": {
@@ -44,6 +51,13 @@
       "source_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
       "source_path": "README.md",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45800491371/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Historical requirement/evidence retained at the pre-reconciliation revision; prior evidence qualifies only the original bounded behavior, not this expanded direction.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000008.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000008.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

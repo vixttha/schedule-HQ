@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000017",
+  "title": "Automated Issue and Draft PR Management",
+  "summary": "Discover eligible issues, document confirmed defects, and prepare authorized issue records and draft PRs for isolated Ghost engineering without official acceptance or integration.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Schedule HQ modular product direction and catalog reconciliation, 2026-12-02; see docs/SCHEDULE-HQ-MODULAR-DIRECTION-2026-12-02.md"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "critical",
+  "complexity": "unknown",
+  "categories": [
+    "schedule",
+    "engineering",
+    "modular"
+  ],
+  "benefits": [
+    "Discover eligible issues, document confirmed defects, and prepare authorized issue records and draft PRs for isolated Ghost engineering without official acceptance or integration."
+  ],
+  "risks": [
+    "Issue/PR side effects require owner scope and resource-side permission qualification."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000004",
+    "IDEA-000010"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Historical project requirement context, not evidence of implementation or live qualification.",
+      "repository": "vixttha/schedule-HQ",
+      "commit": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "path": "features/records/FEAT-000001.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-02T14:07:07Z",
+    "reason": "Owner approved the modular product direction and catalog reconciliation. Timestamp is the reconciliation recording time; detailed implementation and qualification remain separately authorized."
+  }
+}

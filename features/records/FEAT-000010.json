@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
   "id": "FEAT-000010",
-  "title": "Release stop and escalation rules",
-  "summary": "Stop after verified applicable gates; escalate actionable blockers without competing writes.",
+  "title": "Adaptive Session Lifecycle",
+  "summary": "Support ongoing assistance, owner-bounded or completion-driven sessions, safe pause/resume, emergency stop, and explicit blocked/terminal dispositions without mistaking a completed scheduler invocation for completed engineering.",
   "kind": "workflow",
   "lifecycle_status": "in_progress",
   "implementation_status": "in_progress",
   "idea_ids": [
-    "IDEA-000010"
+    "IDEA-000010",
+    "IDEA-000012",
+    "IDEA-000013",
+    "IDEA-000014",
+    "IDEA-000018"
   ],
   "acceptance_criteria": [
-    "Stop after verified applicable gates; escalate actionable blockers without competing writes.",
+    "Owner selects ongoing, completion-driven or time-bounded operating mode; no arbitrary cutoff in completion-driven sessions.",
+    "Continue eligible work beyond one issue or invocation, resume unfinished work, and perform bounded final discovery before declaring verified completion.",
+    "On interruption, loss of capability, ambiguous ownership or terminal blocker, stop mutations safely and preserve recoverable evidence; do not silently stop every task or claim success.",
+    "Confirm actual shutdown or report unavailable shutdown control, distinguish latest candidate from last qualified recovery point, and require separate owner approval for integration.",
     "Fresh exact-revision verification and owner review required."
   ],
   "testing": {
@@ -44,6 +51,13 @@
       "source_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
       "source_path": "src/schedule_hq/policy/intent.py",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45800491371/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Historical requirement/evidence retained at the pre-reconciliation revision; prior evidence qualifies only the original bounded behavior, not this expanded direction.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000010.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000010.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

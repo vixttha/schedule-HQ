@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
   "id": "FEAT-000001",
-  "title": "Five coordinated scheduled tasks",
-  "summary": "Use one development task and four read-only tasks, each with a distinct purpose.",
+  "title": "Modular Scheduled Task Architecture",
+  "summary": "Compose reusable responsibility modules into host-configurable scheduled tasks for active or unattended engineering; the original five coordinated tasks remain a supported preset, not a universal requirement.",
   "kind": "workflow",
   "lifecycle_status": "in_progress",
   "implementation_status": "in_progress",
   "idea_ids": [
-    "IDEA-000001"
+    "IDEA-000001",
+    "IDEA-000012",
+    "IDEA-000013",
+    "IDEA-000018"
   ],
   "acceptance_criteria": [
-    "Use one development task and four read-only tasks, each with a distinct purpose.",
+    "Support configurable task counts and cadence within verified host limits; one or five tasks are examples, not a mandatory count.",
+    "Compose multiple reusable responsibility modules per task, with compatibility and permission checks; support hundreds of valid combinations without requiring hundreds of hardcoded prompts.",
+    "Preserve the historical one-development/four-read-only preset and v1 behavior; do not imply its historical qualification establishes the modular design.",
+    "Require the single-agent, one-lane, five-step contract for every engineering mutation and owner approval before activation.",
     "Fresh exact-revision verification and owner review required."
   ],
   "testing": {
@@ -44,6 +50,13 @@
       "source_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
       "source_path": "config/schedule.json",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45800491371/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Historical requirement/evidence retained at the pre-reconciliation revision; prior evidence qualifies only the original bounded behavior, not this expanded direction.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000001.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

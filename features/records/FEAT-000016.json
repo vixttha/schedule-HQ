@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000016",
+  "title": "Engineering Quality Intelligence",
+  "summary": "Measure the quality and net benefit of scheduled engineering against comparable interactive development and use verified findings to improve future configurations.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000016",
+    "IDEA-000004",
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000007",
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Record revision-bound acceptance coverage, regression outcomes, audit findings, rework, scope compliance and evidence completeness.",
+    "Distinguish measured human acceptance and net engineering benefit from subjective confidence or scheduler success.",
+    "Support comparable controlled evaluation of task configurations and interactive versus scheduled work; disclose confounders and unknowns.",
+    "Do not promote candidate status from quality scores or claim calibrated confidence; advanced qualification requires separate owner approval."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Historical requirement context; new feature is planned and not implemented or qualified.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000004.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000004.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

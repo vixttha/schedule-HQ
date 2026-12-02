@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000014",
+  "title": "Ghost Version Management",
+  "summary": "Maintain cumulative unofficial development candidates across approved planned versions, preserving exact lineage, failed attempts, qualification evidence and recovery points for later owner review.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000014",
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000004",
+    "IDEA-000008",
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Pin accepted baseline and scope; record unique non-reused Ghost identity, intended product version, predecessor, exact SHA, change and issue/PR relationships.",
+    "Advance only with applicable exact-revision tests and audit; preserve failed or unqualified attempts and the last qualified recovery pointer separately.",
+    "Continue across multiple approved planned versions without creating empty Ghost Versions for idle time; native VIB flow when compatible, standalone otherwise.",
+    "Allow later review, selective recovery or abandonment without rewriting official history or automatic integration, release, tag or main mutation.",
+    "Final numbering and ref convention require separately approved design; do not assert official version acceptance."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Historical requirement context; new feature is planned and not implemented or qualified.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000001.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -15,3 +15,10 @@
 | IDEA-000009 | Rename-safe project identity | captured | planned |
 | IDEA-000010 | Release stop and escalation rules | captured | planned |
 | IDEA-000011 | Durable private execution history | exploring | in\_progress |
+| IDEA-000012 | Adaptive Responsibility Management | adopted | planned |
+| IDEA-000013 | Active and Unattended Development Modes | adopted | planned |
+| IDEA-000014 | Ghost Version Management | adopted | planned |
+| IDEA-000015 | Cross-Session and Cross-Harness Handoff | adopted | planned |
+| IDEA-000016 | Engineering Quality Intelligence | adopted | planned |
+| IDEA-000017 | Automated Issue and Draft PR Management | adopted | planned |
+| IDEA-000018 | Intelligent Session Configuration and Onboarding | adopted | planned |

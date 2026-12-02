@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
   "id": "FEAT-000011",
-  "title": "Durable private execution history",
-  "summary": "Persist private local observations, delivery cursors and fenced write intents with bounded replay and restore.",
+  "title": "Persistent Engineering Continuity",
+  "summary": "Extend private execution history with durable authorized task assignments, phase, pending work, candidate lineage, recovery points and handoffs across invocations and compatible agent harnesses.",
   "kind": "capability",
   "lifecycle_status": "in_progress",
   "implementation_status": "in_progress",
   "idea_ids": [
-    "IDEA-000011"
+    "IDEA-000011",
+    "IDEA-000012",
+    "IDEA-000014",
+    "IDEA-000015",
+    "IDEA-000016"
   ],
   "acceptance_criteria": [
-    "Private storage rejects conflicting run identities and preserves monotonic cursors.",
-    "Restore and replay pass cross-platform tests; actual host storage and delivery require separate qualification."
+    "Retain existing private observation, monotonic cursor, conflict detection, restore/replay and fenced-intent guarantees.",
+    "Recover exact scope, phase, ownership and candidate state from durable project-bound records before work; reject stale, duplicate or ambiguous transactions.",
+    "Preserve cumulative Ghost lineage, failed attempts and qualified recovery pointers; no fabricated state from chat memory or transient runner files.",
+    "Separate public-safe engineering evidence from private identifiers, prompts and acknowledgments; host persistence and real delivery require separate qualification.",
+    "Use the smallest supported portable mechanism; no mandatory external service or change to historical schemas absent separate approval.",
+    "Fresh exact-revision verification and owner review required."
   ],
   "testing": {
     "status": "untested"
@@ -30,6 +38,13 @@
       "source_sha": "68ef756efb5c723d1c85eff3241ec91b5e59e271",
       "source_path": "tests/test_audit_repairs.py",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45815052657/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Historical requirement/evidence retained at the pre-reconciliation revision; prior evidence qualifies only the original bounded behavior, not this expanded direction.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000011.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000011.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

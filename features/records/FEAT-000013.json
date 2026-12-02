@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000013",
+  "title": "Active and Unattended Development Modes",
+  "summary": "Support scheduled assistance during interactive coding and autonomous-within-scope continuation while the owner is away, plus research, maintenance and quality modes.",
+  "kind": "workflow",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000013",
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000003",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Support active development with read-only advisory work while another authorized coding agent owns the lane; require explicit safe handoff before scheduled mutations.",
+    "Support unattended continuation from an approved baseline, queue and version plan, in the original associated conversation.",
+    "Offer reusable configurations for research, maintenance and ongoing quality checks; mode does not grant authority.",
+    "Demonstrate transition between interactive and unattended work, owner pause/resume and no conflicting changes."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Historical requirement context; new feature is planned and not implemented or qualified.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000001.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000001.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

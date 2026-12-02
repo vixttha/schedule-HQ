@@ -1,16 +1,23 @@
 {
   "schema_version": 1,
   "id": "FEAT-000002",
-  "title": "Exclusive mutation lane",
-  "summary": "Fail closed on ambiguous ownership; require current canonical handoff and lease.",
+  "title": "Adaptive Single-Lane Engineering",
+  "summary": "One logical engineering agent, one active mutation lane, and the mandatory Head → Worker → Validate → Internal Auditor → Head cycle; eligible tasks may request ownership only within approved scope and a verified handoff.",
   "kind": "workflow",
   "lifecycle_status": "in_progress",
   "implementation_status": "in_progress",
   "idea_ids": [
-    "IDEA-000002"
+    "IDEA-000002",
+    "IDEA-000012",
+    "IDEA-000015",
+    "IDEA-000017"
   ],
   "acceptance_criteria": [
-    "Fail closed on ambiguous ownership; require current canonical handoff and lease.",
+    "For every engineering transaction execute Head → Worker → Validate → Internal Auditor → Head with the same agent, no delegation or concurrent implementation.",
+    "Separate responsibility from mutation authority; permit only an explicitly eligible task with verified current ownership, exact revision and scope to mutate, never a permanent required Task 01 writer.",
+    "Coordinate with interactive coding agents through explicit handoff; if ownership is ambiguous or stale, fail closed without writes or automatic takeover.",
+    "No scheduled push or merge to main, official integration, release, tag, force-push or authority escalation; preserve historical checkpoints and owner control.",
+    "Retain the legacy fixed-writer mode and existing negative lease regressions as historical compatibility obligations.",
     "Fresh exact-revision verification and owner review required."
   ],
   "testing": {
@@ -44,6 +51,13 @@
       "source_sha": "be42c3df5280ef09b8d7167d2da9b8dc2a14606d",
       "source_path": "src/schedule_hq/history/store.py",
       "receipt": "https://github.com/vixttha/schedule-HQ/actions/runs/45800491371/attempts/1"
+    },
+    {
+      "kind": "other",
+      "claim": "Historical requirement/evidence retained at the pre-reconciliation revision; prior evidence qualifies only the original bounded behavior, not this expanded direction.",
+      "source_sha": "14dc99e549728b7a18d57bad89b506f000a485de",
+      "source_path": "features/records/FEAT-000002.json",
+      "receipt": "https://github.com/vixttha/schedule-HQ/blob/14dc99e549728b7a18d57bad89b506f000a485de/features/records/FEAT-000002.json"
     }
   ],
   "release_membership": "NOT_ASSERTED"

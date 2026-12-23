@@ -49,7 +49,7 @@ The frozen template source [e0f9e7a](https://github.com/vixttha/schedule-HQ/comm
 
 | Tool | Dedicated branch |
 | --- | --- |
-| Version-Issues-Hub | [VIB](https://github.com/vixttha/schedule-HQ/tree/Version-Issues-Hub) |
+| Version-Issues-Hub — RETIRED; historical only; do not use or schedule | [Historical VIB branch](https://github.com/vixttha/schedule-HQ/tree/Version-Issues-Hub) |
 | Veraphify | [Veraphify](https://github.com/vixttha/schedule-HQ/tree/Veraphify) |
 | Provenistem | [Provenistem](https://github.com/vixttha/schedule-HQ/tree/Provenistem) |
 | README HQ | [Pinned reader adoption](https://github.com/vixttha/schedule-HQ/tree/f1ab0fa8634ce3a6a8a83fc50c29a051d177a62e) |

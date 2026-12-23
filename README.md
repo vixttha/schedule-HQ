@@ -4,4 +4,4 @@ Working name; IDs and file paths are independent of the brand. A portable operat
 
 Start with [workflow](WORKFLOW.md), [configuration](schedule.json), [task prompts](TASKS.md), [receipt example](examples/receipt.json), and [dashboard](dashboard.html). Use the GitHub Actions proof from the candidate branch. Do not publish private scheduler logs, conversation IDs, credentials or personal details.
 
-Installations: VIB, Veraphify, Provenistem are separate branches; do not merge their contents into product source. See [pins](dependencies.json). Product acceptance requires fresh adopter evidence, not merely upstream green runs.
+Installations: Veraphify and Provenistem are separate branches. VIB is permanently retired and must not be installed, executed, or scheduled; do not merge their contents into product source. See [pins](dependencies.json). Product acceptance requires fresh adopter evidence, not merely upstream green runs.

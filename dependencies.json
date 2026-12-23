@@ -1,11 +1,4 @@
 {
-  "vib": {
-    "source": "vixttha/Version-Issues-Hub",
-    "sha": "26e9fe8c019a33c5f84f77a37da70925505204e3",
-    "version": "v0.0.0.36 engineering",
-    "branch": "Version-Issues-Hub",
-    "installed_sha": "164838110fe5a28582d0625a4a92ba89e305c0dc"
-  },
   "veraphify": {
     "source": "vixttha/Veraphify",
     "sha": "66e822b56528c5f3e7b7730709d4b472ae2d5f1e",
